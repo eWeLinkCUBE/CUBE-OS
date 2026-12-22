@@ -1,0 +1,11 @@
+{
+    "sha512": "61f31fad731987598590c322c55f87a1af31e69467eda6eb3c29a39f7908d0daf70361e005540ec34f5d5866f4c2624d009732337f18f8ab5820828de95eb5dd",
+    "compatible": "cube-vm-x86_64",
+    "version": "2.16.2",
+    "uri": "https://github.com/eWeLinkCUBE/CUBE-OS/releases/download/v{version}/sdcard.raucb",
+    "whitelist": [
+        "5e6azsc9o0",
+        "rnrliwsrfz"
+    ],
+    "versionThresholds": {}
+}
