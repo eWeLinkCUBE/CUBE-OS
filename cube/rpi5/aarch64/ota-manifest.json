@@ -3,9 +3,6 @@
     "compatible": "cube-rpi5-aarch64",
     "version": "2.16.2",
     "uri": "https://github.com/eWeLinkCUBE/CUBE-OS/releases/download/v{version}/raspberrypi5_64_prod.raucb",
-    "whitelist": [
-        "4g9vcz96zk",
-        "rz2brlchne"
-    ],
+    "whitelist": [],
     "versionThresholds": {}
 }
