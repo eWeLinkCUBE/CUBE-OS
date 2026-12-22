@@ -1,0 +1,11 @@
+{
+    "sha512": "5ed1f76d8759773638edf367ed91768232cac459f3e43c8ce0935c029fa487fcd33a1931e4fbee067f5fc9b53d5e6ec3b62bd84aa940becb9f2e0686e0417ed7",
+    "compatible": "cube-rpi4-aarch64",
+    "version": "2.16.2",
+    "uri": "https://github.com/eWeLinkCUBE/CUBE-OS/releases/download/v{version}/raspberrypi4_64_prod.raucb",
+    "whitelist": [
+        "4g9vcz96zk",
+        "rz2brlchne"
+    ],
+    "versionThresholds": {}
+}
