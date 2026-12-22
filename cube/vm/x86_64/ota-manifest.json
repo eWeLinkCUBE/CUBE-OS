@@ -3,9 +3,6 @@
     "compatible": "cube-vm-x86_64",
     "version": "2.16.2",
     "uri": "https://github.com/eWeLinkCUBE/CUBE-OS/releases/download/v{version}/sdcard.raucb",
-    "whitelist": [
-        "5e6azsc9o0",
-        "rnrliwsrfz"
-    ],
+    "whitelist": [],
     "versionThresholds": {}
 }
